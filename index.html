@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dawdi Parfum | عطور جنيبيك</title>
+  <meta name="description" content="اكتشف مجموعتنا الفاخرة من العطور الأصلية وعبوات التجريب بجودة عالية وأسعار مناسبة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <span>توصيل متوفر إلى جميع المدن المغربية</span>
+    <a href="https://www.instagram.com/dawdi.parfum" target="_blank" rel="noopener">تابعنا على إنستغرام ↗</a>
+  </div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Dawdi Parfum">
+      <span class="brand-mark">D</span>
+      <span>
+        <strong>DAWDI</strong>
+        <small>PARFUM</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a class="active" href="#top">الرئيسية</a>
+      <a href="#collection">المجموعات</a>
+      <a href="#offers">العروض</a>
+      <a href="#about">من نحن</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="بحث">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+      <button class="cart-btn" id="cartBtn" aria-label="سلة المشتريات">
+        <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 10.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 1.9-1.4L21 7H6"></path><circle cx="9" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="القائمة"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">مجموعة حصرية • 2026</span>
+        <h1>عطر يعبّر<br><em>عن شخصيتك</em></h1>
+        <p>اكتشف روائح مستوحاة من أشهر العطور العالمية، بجودة فاخرة وأسعار تبدأ من 9 دراهم.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#collection">تسوّق الآن <span>←</span></a>
+          <a class="text-link" href="#offers">شوف العروض</a>
+        </div>
+        <div class="trust-row">
+          <div><strong>+2K</strong><span>عميل سعيد</span></div>
+          <div><strong>100%</strong><span>جودة مضمونة</span></div>
+          <div><strong>24H</strong><span>تجهيز الطلب</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="gold-ring"></div>
+        <img src="assets/hero.png" alt="عرض مجموعة عطور Dawdi">
+        <div class="floating-badge"><strong>-40%</strong><span>عرض خاص</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="مميزات المتجر">
+      <div class="ticker-track">
+        <span>✦ تعبئة فاخرة</span><span>✦ ثبات طويل</span><span>✦ جودة عالية</span><span>✦ أسعار مناسبة</span><span>✦ توصيل سريع</span>
+        <span>✦ تعبئة فاخرة</span><span>✦ ثبات طويل</span><span>✦ جودة عالية</span><span>✦ أسعار مناسبة</span><span>✦ توصيل سريع</span>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">اختياراتنا لك</span>
+          <h2>المجموعات الأكثر طلباً</h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="تصنيف المنتجات">
+          <button class="filter active" data-filter="all">الكل</button>
+          <button class="filter" data-filter="men">رجالي</button>
+          <button class="filter" data-filter="women">نسائي</button>
+          <button class="filter" data-filter="unisex">للجنسين</button>
+        </div>
+      </div>
+
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="promo" id="offers">
+      <div class="promo-image">
+        <img src="assets/special.png" alt="عرض العطور الخاص">
+      </div>
+      <div class="promo-copy">
+        <span class="eyebrow">عرض الحزمة الخاصة</span>
+        <h2>عبوات جنيبيك<br><em>بسعر الجملة</em></h2>
+        <p>اختر الحجم الذي يناسبك، واستمتع بتكلفة أقل لكل قطرة.</p>
+        <div class="size-options">
+          <button data-price="11"><strong>24 قطعة</strong><span>11 د.م</span></button>
+          <button data-price="10.5"><strong>50 قطعة</strong><span>10.5 د.م</span></button>
+          <button data-price="10"><strong>100 قطعة</strong><span>10 د.م</span></button>
+          <button class="selected" data-price="9"><strong>240 قطعة</strong><span>9 د.م</span></button>
+        </div>
+        <button class="primary-btn add-box" id="addBox">أضف العرض للسلة <span>←</span></button>
+      </div>
+    </section>
+
+    <section class="story" id="about">
+      <div class="story-card">
+        <span class="eyebrow">قصة Dawdi</span>
+        <h2>الرائحة التي تبقى،<br>والذكرى التي تدوم.</h2>
+        <p>نختار لك عطوراً تجمع بين الفخامة والدفء، ونوفرها في أحجام متنوعة تناسبك في كل مناسبة.</p>
+        <a class="text-link gold" href="https://www.instagram.com/dawdi.parfum" target="_blank" rel="noopener">اكتشف قصتنا على إنستغرام</a>
+      </div>
+      <img src="assets/collection.png" alt="مجموعة Dawdi الخاصة">
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <a class="brand light" href="#top"><span class="brand-mark">D</span><span><strong>DAWDI</strong><small>PARFUM</small></span></a>
+      <p>عطور تعبّر عنك وترافق كل لحظاتك.</p>
+    </div>
+    <div>
+      <h3>روابط سريعة</h3>
+      <a href="#collection">المجموعات</a>
+      <a href="#offers">العروض</a>
+      <a href="#about">من نحن</a>
+    </div>
+    <div>
+      <h3>تواصل معنا</h3>
+      <a href="https://www.instagram.com/dawdi.parfum" target="_blank" rel="noopener">Instagram: @dawdi.parfum</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة المشتريات">
+    <div class="cart-head"><h2>سلة المشتريات</h2><button id="closeCart" aria-label="إغلاق">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">سلتك فارغة حالياً</p></div>
+    <div class="cart-footer">
+      <div><span>المجموع</span><strong id="cartTotal">0 د.م</strong></div>
+      <button class="checkout-btn" id="checkoutBtn">إتمام الطلب عبر واتساب</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="search-modal" id="searchModal">
+    <button id="closeSearch" aria-label="إغلاق">×</button>
+    <label for="searchInput">ابحث عن عطر</label>
+    <input id="searchInput" type="search" placeholder="مثلاً: Sauvage، أو عطر نسائي..." autocomplete="off">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
